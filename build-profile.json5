@@ -1,0 +1,55 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "material": {
+          "certpath": "C:/Users/zhangzihang/.ohos/config/openharmony/default_AnimalShopping_NMGhp9dBu67iVLLAdwJMqHT-59_n1mm4hPyXbdSE53U=.cer",
+          "storePassword": "0000001B95BF07A7BF01045339FCF6D5106BC02B9E050C617083EA7F5939B4D166A861C0D6EFC0CD9EF75F",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001BFF3026B09907A153D4EE9A3FDE72B0101BFD5FE55F72F3F3AFE91F408ECB9DF53C273F73473CBD",
+          "profile": "C:/Users/zhangzihang/.ohos/config/openharmony/default_AnimalShopping_NMGhp9dBu67iVLLAdwJMqHT-59_n1mm4hPyXbdSE53U=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:/Users/zhangzihang/.ohos/config/openharmony/default_AnimalShopping_NMGhp9dBu67iVLLAdwJMqHT-59_n1mm4hPyXbdSE53U=.p12"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": 12,
+        "compileSdkVersion": 12,
+        "runtimeOS": "OpenHarmony",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
