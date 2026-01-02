@@ -1,0 +1,8 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/AppFiring",
+    "pages/MainPage",
+    "pages/test"
+  ]
+}
